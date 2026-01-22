@@ -1,0 +1,57 @@
+{
+  "Result": {
+    "DomainBasicDetails": {
+      "DomainName": "example.com",
+      "DomainId": 12345678
+    },
+    "CustomHostRecords": {
+      "Records": [
+        {
+          "RecordId": 1001,
+          "RecordType": 1,
+          "Host": "@",
+          "Data": "192.0.2.1",
+          "Ttl": 1800,
+          "Priority": 0,
+          "IsActive": true
+        },
+        {
+          "RecordId": 1002,
+          "RecordType": 2,
+          "Host": "www",
+          "Data": "example.com",
+          "Ttl": 1800,
+          "Priority": 0,
+          "IsActive": true
+        },
+        {
+          "RecordId": 1003,
+          "RecordType": 3,
+          "Host": "@",
+          "Data": "mail.example.com",
+          "Ttl": 1800,
+          "Priority": 10,
+          "IsActive": true
+        },
+        {
+          "RecordId": 1004,
+          "RecordType": 5,
+          "Host": "@",
+          "Data": "v=spf1 include:_spf.example.com ~all",
+          "Ttl": 1800,
+          "Priority": 0,
+          "IsActive": true
+        },
+        {
+          "RecordId": 1005,
+          "RecordType": 8,
+          "Host": "@",
+          "Data": "2001:0db8:85a3:0000:0000:8a2e:0370:7334",
+          "Ttl": 1800,
+          "Priority": 0,
+          "IsActive": true
+        }
+      ]
+    }
+  }
+}
